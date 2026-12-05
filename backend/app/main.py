@@ -14,7 +14,7 @@ class Course(BaseModel):
     @classmethod
     def grade_on_scale(cls, value: float) -> float:
         if value not in ALLOWED_GRADES:
-            raise ValueError(f"Ocena musi należeć do skali {ALLOWED_GRADES}")
+            raise ValueError(f"Ocena musi należeć do skali {ALLOWED_GRADES}!")
         return value
 
 
